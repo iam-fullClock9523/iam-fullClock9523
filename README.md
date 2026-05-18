@@ -2,17 +2,15 @@
 
 I'm **iam-fullClock9523**, a data scientist.
 
-## About
 
-- 🌱 Always learning new things
-- 👯 Looking to collaborate on open source
-- 🛠️ Build small, ship often
-- 📚 Reading the source is the best documentation
+Here are some ideas to get you started:
 
-## Tech
-
-`Kafka` `JavaScript` `Dart` `Scala`
-
----
-
-_Neovim convert._
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
